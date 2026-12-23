@@ -55,3 +55,19 @@ Interiores:
 
 Spawn del mundo: (-15.71, 0.45, 35.16), mirando hacia el club.
 Los paneles 2, 4 y 7 quedan detrás del spawn; de frente se ven el 6, 8 y 5.
+
+## Actualización 23 dic 2026 — 33 paneles
+| Panel | Archivo | Dónde está |
+|---|---|---|
+| 23 | panel23.png | Habitación privada, cuadro 1 |
+| 24 | panel24.png | Habitación privada, cuadro 2 |
+| 25 | panel25.png | Habitación privada, cuadro 3 |
+| 26 | panel26.png | Habitación privada, cuadro 4 |
+| 27 | panel27.png | Habitación privada, cuadro 5 |
+| 28 | panel28.png | Habitación privada, cuadro 6 |
+| 29 | panel29.png | Habitación privada, cuadro 7 |
+| 30 | panel30.png | Habitación privada, cuadro 8 |
+| 31 | panel31.png | Cartel exterior fachada oeste |
+| 32 | panel32.png | Cartel exterior fachada centro |
+| 33 | panel33.png | Cartel exterior fachada este |
+Total: 33 paneles. VRChat descarga 1 cada 5 s, unos 3 minutos en cargar todos.
