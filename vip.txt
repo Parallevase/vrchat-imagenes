@@ -1,3 +1,3 @@
 # Lista VIP - Vanilla Unicorn
-Cooper951:owner
+Cooper951:vip
 SoyPunky:owner
