@@ -7,4 +7,4 @@ HEXTERPLAY:staff
 isNOTreal:dancer
 miguelteam48:bartender
 1Wololo:staff
-Doctor_palito:cortezano
+Doctor_palito:bartender
